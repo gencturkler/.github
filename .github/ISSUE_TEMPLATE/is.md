@@ -1,5 +1,5 @@
 ---
-name: İş
+name: Yeni iş
 about: Yapılacak tek bir iş
 ---
 
