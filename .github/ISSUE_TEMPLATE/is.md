@@ -8,6 +8,8 @@ about: Yapılacak tek bir iş
 
 <!-- İş genc-portal'da değilse yukarıdaki satırı sil. Boş kalan başlığı da silebilirsin. -->
 
+**Yapan:** · **Eşi:** · **Riskli yer:** evet / hayır
+
 **Ne istiyoruz** (bugün ne eksik, kime ne kazandırır; iki üç cümle)
 
 
