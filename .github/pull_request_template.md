@@ -3,6 +3,9 @@ Closes #
 **Ne değişti**
 
 
+**Üye ne fark eder** (Yenilikler sayfasına girecek bir iki cümle; yoksa "Hiçbir şey")
+
+
 **Nasıl denenir**
 1.
 
